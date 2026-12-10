@@ -1,0 +1,27 @@
+# Bases crudas del LAA: nunca se suben (la base pública es el CSV de datos/)
+datos/*.xlsx
+*raw*.xlsx
+~$*
+
+# R y RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Credenciales: nunca se suben
+.Renviron
+*.token
+
+# Despliegue de shinyapps.io (rsconnect)
+rsconnect/
+app/rsconnect/
+
+# renv (se sube renv.lock, no la librería)
+renv/library/
+renv/staging/
+renv/local/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

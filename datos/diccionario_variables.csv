@@ -1,0 +1,22 @@
+columna,descripcion
+anio,Año de ingreso
+mes,Mes de ingreso
+provincia,Provincia (catálogo oficial)
+canton,"Cantón (catálogo oficial, 84 cantones)"
+distrito,Distrito oficial (vacío si no se pudo asignar)
+localidad,Poblado anotado cuando no se pudo asignar distrito
+lugar_anotado,Lugar tal como se anotó en la base original
+pH,pH en agua
+Acidez,"Acidez extraíble, cmol(+)/L (KCl)"
+Ca,"Ca, cmol(+)/L (KCl)"
+Mg,"Mg, cmol(+)/L (KCl)"
+K,"K, cmol(+)/L (Olsen modificado)"
+Cu,"Cu, mg/L (Olsen modificado)"
+Mn,"Mn, mg/L (Olsen modificado)"
+Fe,"Fe, mg/L (Olsen modificado)"
+Zn,"Zn, mg/L (Olsen modificado)"
+P,"P, mg/L (Olsen modificado)"
+CICE,"CICE = acidez + Ca + Mg + K, cmol(+)/L (recalculada)"
+SAT_ACIDEZ,"Saturación de acidez = 100 x acidez / CICE, % (recalculada)"
+fila_excel,Fila en suelos_tec_raw.xlsx
+atipico_z36,"TRUE si |z| > 3,6 con el criterio del manuscrito"

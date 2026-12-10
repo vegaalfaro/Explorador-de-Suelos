@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Si usa este código o estos datos, por favor cítelos así."
+title: "suelosCR: código y datos de fertilidad de suelos del Laboratorio de Análisis Agronómicos del TEC (2016-2026)"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/vegaalfaro/Explorador-de-Suelos"
+url: "https://avega.shinyapps.io/suelosCR/"
+authors:
+  - family-names: Vega-Alfaro
+    given-names: Andrey
+    orcid: "https://orcid.org/0000-0002-3293-9456"
+    affiliation: "Escuela de Ingeniería en Agronomía, Instituto Tecnológico de Costa Rica"
+  - family-names: Rojas-Valerio
+    given-names: S.
+    orcid: "https://orcid.org/0009-0000-8067-4811"
+    affiliation: "Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica"
+  - family-names: Murillo-Moya
+    given-names: M.
+    orcid: "https://orcid.org/0009-0004-2173-6479"
+    affiliation: "Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica"
+  - family-names: Fallas-Chinchilla
+    given-names: Génesis
+    orcid: "https://orcid.org/0009-0006-3795-4643"
+    affiliation: "Escuela de Ingeniería en Agronomía, Instituto Tecnológico de Costa Rica"
+  - family-names: Esquivel-Segura
+    given-names: E.
+    orcid: "https://orcid.org/0000-0001-9553-060X"
+    affiliation: "Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica"
+keywords:
+  - fertilidad de suelos
+  - Costa Rica
+  - modelos mixtos
+  - Shiny
