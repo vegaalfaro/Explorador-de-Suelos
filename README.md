@@ -7,7 +7,7 @@ Código y datos del artículo:
 Incluye la base histórica de análisis químicos de suelo del Laboratorio de Análisis Agronómicos (LAA) del Instituto Tecnológico de Costa Rica (2016–2026), el script con todos los análisis del artículo y la aplicación Shiny **Explorador de Suelos**.
 
 - Aplicación en línea: https://avega.shinyapps.io/suelosCR/
-- DOI del código y los datos: [agregar DOI de Zenodo]
+
 
 ## Estructura
 
