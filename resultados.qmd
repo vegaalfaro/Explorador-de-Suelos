@@ -1,0 +1,47 @@
+---
+title: "Resultados"
+---
+
+## Descomposición de la varianza
+
+Proporción de la varianza de cada propiedad explicada por la provincia, el cantón, el distrito y la variación dentro de distrito (residual).
+
+![](resultados/figuras/figura4_varianza.png)
+
+## Componentes principales
+
+![](resultados/figuras/figura3_pca.png)
+
+## Correlaciones de Spearman
+
+![](resultados/figuras/correlograma.png)
+
+## Mapas por cantón
+
+Promedio de cada propiedad por cantón. Gris oscuro: menos de 10 muestras. Gris claro: sin muestras.
+
+::: {layout-ncol=3}
+![pH](resultados/figuras/mapa_pH.png)
+
+![Acidez](resultados/figuras/mapa_Acidez.png)
+
+![Saturación de acidez](resultados/figuras/mapa_SAT_ACIDEZ.png)
+
+![Ca](resultados/figuras/mapa_Ca.png)
+
+![Mg](resultados/figuras/mapa_Mg.png)
+
+![K](resultados/figuras/mapa_K.png)
+
+![CICE](resultados/figuras/mapa_CICE.png)
+
+![P](resultados/figuras/mapa_P.png)
+
+![Fe](resultados/figuras/mapa_Fe.png)
+
+![Mn](resultados/figuras/mapa_Mn.png)
+
+![Cu](resultados/figuras/mapa_Cu.png)
+
+![Zn](resultados/figuras/mapa_Zn.png)
+:::

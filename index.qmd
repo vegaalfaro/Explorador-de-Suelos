@@ -1,0 +1,33 @@
+---
+title: "Explorador de Suelos"
+subtitle: "Una década de análisis de suelo del Laboratorio de Análisis Agronómicos del TEC"
+toc: false
+---
+
+Este sitio reúne los datos, el código y los resultados del artículo sobre la variación espacial de la fertilidad de los suelos agrícolas de Costa Rica, a partir de la base histórica del Laboratorio de Análisis Agronómicos (LAA) del Instituto Tecnológico de Costa Rica.
+
+::: {.callout-tip}
+## Consulte los datos
+La aplicación **Explorador de Suelos** permite consultar promedios de pH, acidez, bases, fósforo y micronutrientes por provincia, cantón y distrito: [abrir la aplicación](https://avega.shinyapps.io/suelosCR/).
+:::
+
+## En números
+
+- **6 022** muestras de suelo, de enero de 2016 a noviembre de 2026
+- **12** propiedades químicas
+- **7** provincias, **51** cantones y **124** distritos
+- Mayor cobertura en la Región Huetar Norte (San Carlos, Los Chiles, Guatuso, Upala, Sarapiquí y Río Cuarto)
+
+## Hallazgo principal
+
+La mayor parte de la variación de las propiedades químicas del suelo ocurre **dentro de cada distrito** (entre 70 % y 92 %, según la propiedad). Los promedios por cantón o provincia son una referencia útil, pero no sustituyen el análisis de suelo de cada finca.
+
+![Cobertura de la base: número de muestras por cantón.](resultados/figuras/figura1_cobertura.png){width=80%}
+
+## Reproducibilidad
+
+Todo el análisis se reproduce con un solo script de R a partir de la base pública. Vea [Datos](datos.qmd) y el [repositorio en GitHub](https://github.com/vegaalfaro/Explorador-de-Suelos).
+
+## Autores
+
+Andrey Vega-Alfaro, S. Rojas-Valerio, M. Murillo-Moya, Génesis Fallas-Chinchilla y E. Esquivel-Segura. Escuela de Ingeniería en Agronomía y Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica, Campus Tecnológico Local San Carlos.

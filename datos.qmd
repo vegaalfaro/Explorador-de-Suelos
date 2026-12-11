@@ -1,0 +1,46 @@
+---
+title: "Datos"
+---
+
+## Base de datos
+
+[`base_suelos_LAA_2016_2026.csv`](https://github.com/vegaalfaro/Explorador-de-Suelos/blob/main/datos/base_suelos_LAA_2016_2026.csv) contiene 6 022 análisis químicos de suelo ingresados al LAA entre enero de 2016 y noviembre de 2026. Cada fila es una muestra. No incluye nombres de clientes, fincas ni coordenadas: la procedencia se registra por provincia, cantón y distrito oficiales.
+
+Es la base antes de excluir valores atípicos. El script de análisis aplica la depuración (|z| > 3,6) y deja 5 783 registros.
+
+## Variables
+
+| Columna | Descripción |
+|---|---|
+| anio, mes | Fecha de ingreso al laboratorio |
+| provincia, canton, distrito | Ubicación según el catálogo oficial |
+| lugar_anotado | Lugar tal como se anotó en el laboratorio |
+| pH | pH en agua |
+| Acidez, Ca, Mg | cmol(+)/L, extracción con KCl |
+| K | cmol(+)/L, Olsen modificado |
+| P, Cu, Fe, Mn, Zn | mg/L, Olsen modificado |
+| CICE | Acidez + Ca + Mg + K, cmol(+)/L |
+| SAT_ACIDEZ | 100 × Acidez / CICE, % |
+| atipico_z36 | TRUE si la muestra es atípica según el criterio del artículo |
+
+La descripción completa está en [`diccionario_variables.csv`](https://github.com/vegaalfaro/Explorador-de-Suelos/blob/main/datos/diccionario_variables.csv).
+
+## Limpieza
+
+La base cruda del laboratorio tenía 6 603 filas. El registro de cada paso de limpieza (filas sin resultados, duplicados, errores de digitación y asignación de distritos) está en [`revision_limpieza.xlsx`](https://github.com/vegaalfaro/Explorador-de-Suelos/blob/main/datos/limpieza/revision_limpieza.xlsx).
+
+## Reproducir el análisis
+
+1. Descargue o clone el [repositorio](https://github.com/vegaalfaro/Explorador-de-Suelos).
+2. Abra el proyecto de RStudio e instale los paquetes con `renv::restore()`.
+3. Ejecute:
+
+```r
+source("analisis/suelos_analisis.R")
+```
+
+Las tablas se guardan en `resultados/tablas/` y las figuras en `resultados/figuras/`. Se requiere R 4.2 o superior.
+
+## Licencia
+
+Datos bajo licencia CC BY 4.0 y código bajo licencia MIT. Si los usa, cite el artículo (ver [Cómo citar](citar.qmd)).

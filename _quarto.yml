@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+  # Solo estas páginas: evita que Quarto convierta los README de las carpetas
+  render:
+    - index.qmd
+    - datos.qmd
+    - resultados.qmd
+    - app.qmd
+    - citar.qmd
+
+lang: es
+
+website:
+  title: "Explorador de Suelos"
+  site-url: "https://vegaalfaro.github.io/Explorador-de-Suelos/"
+  repo-url: "https://github.com/vegaalfaro/Explorador-de-Suelos"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: datos.qmd
+        text: Datos
+      - href: resultados.qmd
+        text: Resultados
+      - href: app.qmd
+        text: Aplicación
+      - href: citar.qmd
+        text: Cómo citar
+    right:
+      - icon: github
+        href: "https://github.com/vegaalfaro/Explorador-de-Suelos"
+  page-footer:
+    center: "Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica"
+
+format:
+  html:
+    theme: minty
+    toc: true

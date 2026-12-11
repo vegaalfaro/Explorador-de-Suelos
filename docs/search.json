@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "citar.html",
+    "href": "citar.html",
+    "title": "Cómo citar",
+    "section": "",
+    "text": "Vega-Alfaro, A., Rojas-Valerio, S., Murillo-Moya, M., Fallas-Chinchilla, G., & Esquivel-Segura, E. (2026). La fertilidad de los suelos agrícolas varía principalmente a escala local: evidencia de una década de análisis del Laboratorio de Análisis Agronómicos del TEC. En revisión."
+  },
+  {
+    "objectID": "citar.html#artículo",
+    "href": "citar.html#artículo",
+    "title": "Cómo citar",
+    "section": "",
+    "text": "Vega-Alfaro, A., Rojas-Valerio, S., Murillo-Moya, M., Fallas-Chinchilla, G., & Esquivel-Segura, E. (2026). La fertilidad de los suelos agrícolas varía principalmente a escala local: evidencia de una década de análisis del Laboratorio de Análisis Agronómicos del TEC. En revisión."
+  },
+  {
+    "objectID": "citar.html#datos-y-código",
+    "href": "citar.html#datos-y-código",
+    "title": "Cómo citar",
+    "section": "Datos y código",
+    "text": "Datos y código\nVega-Alfaro, A., Rojas-Valerio, S., Murillo-Moya, M., Fallas-Chinchilla, G., & Esquivel-Segura, E. (2026). Explorador de Suelos: datos y código de fertilidad de suelos del Laboratorio de Análisis Agronómicos del TEC (2016–2026). GitHub. https://github.com/vegaalfaro/Explorador-de-Suelos"
+  },
+  {
+    "objectID": "citar.html#contacto",
+    "href": "citar.html#contacto",
+    "title": "Cómo citar",
+    "section": "Contacto",
+    "text": "Contacto\nAndrey Vega-Alfaro, Escuela de Ingeniería en Agronomía, Instituto Tecnológico de Costa Rica. a.vega@itcr.ac.cr"
+  },
+  {
+    "objectID": "resultados.html",
+    "href": "resultados.html",
+    "title": "Resultados",
+    "section": "",
+    "text": "Proporción de la varianza de cada propiedad explicada por la provincia, el cantón, el distrito y la variación dentro de distrito (residual)."
+  },
+  {
+    "objectID": "resultados.html#descomposición-de-la-varianza",
+    "href": "resultados.html#descomposición-de-la-varianza",
+    "title": "Resultados",
+    "section": "",
+    "text": "Proporción de la varianza de cada propiedad explicada por la provincia, el cantón, el distrito y la variación dentro de distrito (residual)."
+  },
+  {
+    "objectID": "resultados.html#componentes-principales",
+    "href": "resultados.html#componentes-principales",
+    "title": "Resultados",
+    "section": "Componentes principales",
+    "text": "Componentes principales"
+  },
+  {
+    "objectID": "resultados.html#correlaciones-de-spearman",
+    "href": "resultados.html#correlaciones-de-spearman",
+    "title": "Resultados",
+    "section": "Correlaciones de Spearman",
+    "text": "Correlaciones de Spearman"
+  },
+  {
+    "objectID": "resultados.html#mapas-por-cantón",
+    "href": "resultados.html#mapas-por-cantón",
+    "title": "Resultados",
+    "section": "Mapas por cantón",
+    "text": "Mapas por cantón\nPromedio de cada propiedad por cantón. Gris oscuro: menos de 10 muestras. Gris claro: sin muestras.\n\n\n\n\n\n\npH\n\n\n\n\n\n\n\nAcidez\n\n\n\n\n\n\n\nSaturación de acidez\n\n\n\n\n\n\n\n\n\nCa\n\n\n\n\n\n\n\nMg\n\n\n\n\n\n\n\nK\n\n\n\n\n\n\n\n\n\nCICE\n\n\n\n\n\n\n\nP\n\n\n\n\n\n\n\nFe\n\n\n\n\n\n\n\n\n\nMn\n\n\n\n\n\n\n\nCu\n\n\n\n\n\n\n\nZn"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Explorador de Suelos",
+    "section": "",
+    "text": "Este sitio reúne los datos, el código y los resultados del artículo sobre la variación espacial de la fertilidad de los suelos agrícolas de Costa Rica, a partir de la base histórica del Laboratorio de Análisis Agronómicos (LAA) del Instituto Tecnológico de Costa Rica."
+  },
+  {
+    "objectID": "index.html#en-números",
+    "href": "index.html#en-números",
+    "title": "Explorador de Suelos",
+    "section": "En números",
+    "text": "En números\n\n6 022 muestras de suelo, de enero de 2016 a noviembre de 2026\n12 propiedades químicas\n7 provincias, 51 cantones y 124 distritos\nMayor cobertura en la Región Huetar Norte (San Carlos, Los Chiles, Guatuso, Upala, Sarapiquí y Río Cuarto)"
+  },
+  {
+    "objectID": "index.html#hallazgo-principal",
+    "href": "index.html#hallazgo-principal",
+    "title": "Explorador de Suelos",
+    "section": "Hallazgo principal",
+    "text": "Hallazgo principal\nLa mayor parte de la variación de las propiedades químicas del suelo ocurre dentro de cada distrito (entre 70 % y 92 %, según la propiedad). Los promedios por cantón o provincia son una referencia útil, pero no sustituyen el análisis de suelo de cada finca.\n\n\n\nCobertura de la base: número de muestras por cantón."
+  },
+  {
+    "objectID": "index.html#reproducibilidad",
+    "href": "index.html#reproducibilidad",
+    "title": "Explorador de Suelos",
+    "section": "Reproducibilidad",
+    "text": "Reproducibilidad\nTodo el análisis se reproduce con un solo script de R a partir de la base pública. Vea Datos y el repositorio en GitHub."
+  },
+  {
+    "objectID": "index.html#autores",
+    "href": "index.html#autores",
+    "title": "Explorador de Suelos",
+    "section": "Autores",
+    "text": "Autores\nAndrey Vega-Alfaro, S. Rojas-Valerio, M. Murillo-Moya, Génesis Fallas-Chinchilla y E. Esquivel-Segura. Escuela de Ingeniería en Agronomía y Laboratorio de Análisis Agronómicos, Instituto Tecnológico de Costa Rica, Campus Tecnológico Local San Carlos."
+  },
+  {
+    "objectID": "datos.html",
+    "href": "datos.html",
+    "title": "Datos",
+    "section": "",
+    "text": "base_suelos_LAA_2016_2026.csv contiene 6 022 análisis químicos de suelo ingresados al LAA entre enero de 2016 y noviembre de 2026. Cada fila es una muestra. No incluye nombres de clientes, fincas ni coordenadas: la procedencia se registra por provincia, cantón y distrito oficiales.\nEs la base antes de excluir valores atípicos. El script de análisis aplica la depuración (|z| &gt; 3,6) y deja 5 783 registros."
+  },
+  {
+    "objectID": "datos.html#base-de-datos",
+    "href": "datos.html#base-de-datos",
+    "title": "Datos",
+    "section": "",
+    "text": "base_suelos_LAA_2016_2026.csv contiene 6 022 análisis químicos de suelo ingresados al LAA entre enero de 2016 y noviembre de 2026. Cada fila es una muestra. No incluye nombres de clientes, fincas ni coordenadas: la procedencia se registra por provincia, cantón y distrito oficiales.\nEs la base antes de excluir valores atípicos. El script de análisis aplica la depuración (|z| &gt; 3,6) y deja 5 783 registros."
+  },
+  {
+    "objectID": "datos.html#variables",
+    "href": "datos.html#variables",
+    "title": "Datos",
+    "section": "Variables",
+    "text": "Variables\n\n\n\n\n\n\n\nColumna\nDescripción\n\n\n\n\nanio, mes\nFecha de ingreso al laboratorio\n\n\nprovincia, canton, distrito\nUbicación según el catálogo oficial\n\n\nlugar_anotado\nLugar tal como se anotó en el laboratorio\n\n\npH\npH en agua\n\n\nAcidez, Ca, Mg\ncmol(+)/L, extracción con KCl\n\n\nK\ncmol(+)/L, Olsen modificado\n\n\nP, Cu, Fe, Mn, Zn\nmg/L, Olsen modificado\n\n\nCICE\nAcidez + Ca + Mg + K, cmol(+)/L\n\n\nSAT_ACIDEZ\n100 × Acidez / CICE, %\n\n\natipico_z36\nTRUE si la muestra es atípica según el criterio del artículo\n\n\n\nLa descripción completa está en diccionario_variables.csv."
+  },
+  {
+    "objectID": "datos.html#limpieza",
+    "href": "datos.html#limpieza",
+    "title": "Datos",
+    "section": "Limpieza",
+    "text": "Limpieza\nLa base cruda del laboratorio tenía 6 603 filas. El registro de cada paso de limpieza (filas sin resultados, duplicados, errores de digitación y asignación de distritos) está en revision_limpieza.xlsx."
+  },
+  {
+    "objectID": "datos.html#reproducir-el-análisis",
+    "href": "datos.html#reproducir-el-análisis",
+    "title": "Datos",
+    "section": "Reproducir el análisis",
+    "text": "Reproducir el análisis\n\nDescargue o clone el repositorio.\nAbra el proyecto de RStudio e instale los paquetes con renv::restore().\nEjecute:\n\nsource(\"analisis/suelos_analisis.R\")\nLas tablas se guardan en resultados/tablas/ y las figuras en resultados/figuras/. Se requiere R 4.2 o superior."
+  },
+  {
+    "objectID": "datos.html#licencia",
+    "href": "datos.html#licencia",
+    "title": "Datos",
+    "section": "Licencia",
+    "text": "Licencia\nDatos bajo licencia CC BY 4.0 y código bajo licencia MIT. Si los usa, cite el artículo (ver Cómo citar)."
+  },
+  {
+    "objectID": "app.html",
+    "href": "app.html",
+    "title": "Aplicación",
+    "section": "",
+    "text": "La aplicación Explorador de Suelos permite filtrar la base por provincia, cantón y distrito, consultar el número de muestras, la media y la mediana de cada propiedad, y ver su tendencia anual.\nAbrir la aplicación en una ventana nueva\n\n\n\n\n\n\n\nNota\n\n\n\nLas tendencias son descriptivas y no corresponden a muestreos repetidos en los mismos sitios. La mayor parte de la variación ocurre dentro de cada distrito: estos promedios no sustituyen el análisis de suelo de cada finca."
+  }
+]

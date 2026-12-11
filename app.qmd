@@ -1,0 +1,16 @@
+---
+title: "Aplicación"
+toc: false
+---
+
+La aplicación **Explorador de Suelos** permite filtrar la base por provincia, cantón y distrito, consultar el número de muestras, la media y la mediana de cada propiedad, y ver su tendencia anual.
+
+[Abrir la aplicación en una ventana nueva](https://avega.shinyapps.io/suelosCR/){.btn .btn-primary target="_blank"}
+
+```{=html}
+<iframe src="https://avega.shinyapps.io/suelosCR/" width="100%" height="900" style="border: 1px solid #ddd; border-radius: 6px;"></iframe>
+```
+
+::: {.callout-note}
+Las tendencias son descriptivas y no corresponden a muestreos repetidos en los mismos sitios. La mayor parte de la variación ocurre dentro de cada distrito: estos promedios no sustituyen el análisis de suelo de cada finca.
+:::

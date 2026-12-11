@@ -25,3 +25,6 @@ renv/local/
 # Sistema operativo
 .DS_Store
 Thumbs.db
+
+/.quarto/
+**/*.quarto_ipynb

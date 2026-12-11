@@ -67,3 +67,6 @@ shiny::runApp("app")
 ## Contacto
 
 Andrey Vega-Alfaro, Escuela de Ingeniería en Agronomía, Instituto Tecnológico de Costa Rica. a.vega@itcr.ac.cr
+
+
+

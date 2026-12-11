@@ -1,0 +1,16 @@
+---
+title: "Cómo citar"
+toc: false
+---
+
+## Artículo
+
+Vega-Alfaro, A., Rojas-Valerio, S., Murillo-Moya, M., Fallas-Chinchilla, G., & Esquivel-Segura, E. (2026). La fertilidad de los suelos agrícolas varía principalmente a escala local: evidencia de una década de análisis del Laboratorio de Análisis Agronómicos del TEC. *En revisión*.
+
+## Datos y código
+
+Vega-Alfaro, A., Rojas-Valerio, S., Murillo-Moya, M., Fallas-Chinchilla, G., & Esquivel-Segura, E. (2026). *Explorador de Suelos: datos y código de fertilidad de suelos del Laboratorio de Análisis Agronómicos del TEC (2016–2026)*. GitHub. <https://github.com/vegaalfaro/Explorador-de-Suelos>
+
+## Contacto
+
+Andrey Vega-Alfaro, Escuela de Ingeniería en Agronomía, Instituto Tecnológico de Costa Rica. <a.vega@itcr.ac.cr>
